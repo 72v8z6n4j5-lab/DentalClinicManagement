@@ -1,0 +1,12 @@
+CREATE DATABASE DentalClinicDB;
+GO
+USE DentalClinicDB;
+GO
+CREATE TABLE Patients (
+    PatientId INT IDENTITY(1,1) PRIMARY KEY,
+    FirstName NVARCHAR(50) NOT NULL,
+    LastName NVARCHAR(50) NOT NULL,
+    Phone NVARCHAR(30) NULL,
+    Email NVARCHAR(100) NULL
+);
+GO

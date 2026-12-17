@@ -1,2 +1,22 @@
 # DentalClinicManagement
-Java GUI application for managing dental clinic patients using MS SQL Server.
+
+**Тема:** Разработване на графично приложение на Java за управление на пациенти в стоматологичен кабинет с база данни MS SQL Server.
+
+## Функционалности
+- Добавяне на пациент (INSERT)
+- Преглед на пациенти (SELECT)
+- Редактиране на избран пациент (UPDATE)
+- Изтриване на избран пациент (DELETE)
+
+## Технологии
+Java 17, Swing, JDBC, Microsoft SQL Server, Maven.
+
+## Настройка
+1. Инсталирайте JDK 17+, Maven и Microsoft SQL Server.
+2. Отворете `database/create_database.sql` в SQL Server Management Studio и изпълнете скрипта.
+3. В `Database.java` задайте правилния адрес/порт на SQL Server и вашите потребителско име и парола. Не публикувайте реални пароли в GitHub.
+4. Отворете проекта като Maven project в IntelliJ IDEA или NetBeans.
+5. Стартирайте `bg.dentalclinic.Main`.
+
+## Важно
+Проектът е подготвен като начален вариант. Връзката към SQL Server зависи от локалната конфигурация и трябва да бъде настроена и тествана на компютър. Не изпращайте демонстрационно видео, преди реално да стартирате и проверите приложението.
